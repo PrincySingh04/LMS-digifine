@@ -39,3 +39,28 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/app/generated/prisma
+
+# Backup folders
+backup-*/
+backup-app/
+backup-prisma/
+
+# Local AI editor configurations
+.agents/
+.claude/
+.windsurf/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+
+# Environment example file should be allowed
+!.env.example

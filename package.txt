@@ -1,0 +1,16 @@
+npx create-next-app@latest lms-platform
+cd lms-platform
+npm install -D prisma@7
+npm install @prisma/client@7 @prisma/adapter-mariadb@7 dotenv
+npx prisma init --datasource-provider mysql
+node -v
+npm install
+npx prisma validate
+npx prisma migrate status
+npx prisma migrate dev --name init
+npx prisma generate
+npm install better-auth @better-auth/prisma-adapter
+npx auth@latest secret
+npx prisma validate
+npx auth@latest generate
+npx prisma migrate dev --name add-auth
